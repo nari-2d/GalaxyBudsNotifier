@@ -8,6 +8,9 @@ The popup uses Blur my Shell's `bms-popup-blur-target` integration class. To see
 
 The panel menu also includes **Noise control** choices for noise cancelling, transparency, and normal mode. This feature uses the [BudsLink](https://maniacx.github.io/BudsLink/) app as its Bluetooth control backend. Install BudsLink from Flathub or your software manager. When this extension starts at login, it activates BudsLink's background D-Bus service and keeps it running; disabling the extension releases the service. Supported modes depend on earbud model and firmware; see BudsLink's [Samsung compatibility list](https://maniacx.github.io/BudsLink/galaxy). Connection and battery information continue to work without BudsLink.
 
+<img width="1248" height="964" alt="image" src="https://github.com/user-attachments/assets/d475f1dc-baa5-46a7-af28-17fddbf973df" />
+
+
 ## Important: check your desktop
 
 This extension works with **GNOME Shell 45, 46, 47, or 48**. It does not work on Linux Mint's standard Cinnamon desktop. Extension Manager can manage GNOME Shell extensions, but it cannot add them to Cinnamon. On Mint, this requires logging in to a GNOME Shell session.
