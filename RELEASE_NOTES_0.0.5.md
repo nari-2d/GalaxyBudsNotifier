@@ -20,6 +20,6 @@
 
 ## Requirements and notes
 
-- GNOME Shell 45–48.
+- GNOME Shell 45 or above.
 - BudsLink is required for noise controls. Connection notifications and battery display work without it.
 - Noise-control modes available depend on the connected Galaxy Buds model and firmware.
