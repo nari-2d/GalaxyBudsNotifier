@@ -13,7 +13,7 @@ The panel menu also includes **Noise control** choices for noise cancelling, tra
 
 ## Important: check your desktop
 
-This extension works with **GNOME Shell 45, 46, 47, or 48**. It does not work on Linux Mint's standard Cinnamon desktop. Extension Manager can manage GNOME Shell extensions, but it cannot add them to Cinnamon. On Mint, this requires logging in to a GNOME Shell session.
+This extension works with **GNOME Shell 45 or above**. It does not work on Linux Mint's standard Cinnamon desktop. Extension Manager can manage GNOME Shell extensions, but it cannot add them to Cinnamon. On Mint, this requires logging in to a GNOME Shell session.
 
 To see which desktop you are using, open **Settings → About** and look for **Desktop Environment** or **Window Manager**. If it says Cinnamon, this extension will not load in your current session.
 
