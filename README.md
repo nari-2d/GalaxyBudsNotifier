@@ -1,12 +1,11 @@
 # Galaxy Buds Notifier
 
 Galaxy Buds Notifier is a **GNOME Shell extension** for Samsung Galaxy Buds. It puts a headphones button in the top panel, shows connection status and available battery information, and displays a dark popup when your earbuds connect or disconnect.
+<img width="1248" height="964" alt="Captura de tela de 2026-12-05 22-03-52" src="https://github.com/user-attachments/assets/ecd4b47d-53aa-4b8f-ba4f-9eda98b4347d" />
 
 ## Downloads
 
 - [Latest GitHub release](https://github.com/nari-2d/GalaxyBudsNotifier/releases/latest)
-- [Version 0.0.5 installer bundle](GalaxyBudsNotifier-0.0.5.shell-extension.zip)
-- [Version 0.0.5 source archive](GalaxyBudsNotifier-0.0.5.tar.xz)
 
 Future versions will be available on the [Releases page](https://github.com/nari-2d/GalaxyBudsNotifier/releases). Each release should include an installable `.shell-extension.zip`, a source `.tar.xz`, and release notes.
 
@@ -18,7 +17,7 @@ The panel menu also includes **Noise control** choices for noise cancelling, tra
 
 ## Important: check your desktop
 
-This extension works with **GNOME Shell 45, 46, 47, or 48**. It does not work on Linux Mint's standard Cinnamon desktop. Extension Manager can manage GNOME Shell extensions, but it cannot add them to Cinnamon. On Mint, this requires logging in to a GNOME Shell session.
+This extension works with **GNOME Shell 45 or above**. It does not work on Linux Mint's standard Cinnamon desktop. Extension Manager can manage GNOME Shell extensions, but it cannot add them to Cinnamon. On Mint, this requires logging in to a GNOME Shell session.
 
 To see which desktop you are using, open **Settings → About** and look for **Desktop Environment** or **Window Manager**. If it says Cinnamon, this extension will not load in your current session.
 
