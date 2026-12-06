@@ -2,18 +2,19 @@
 
 Galaxy Buds Notifier is a **GNOME Shell extension** for Samsung Galaxy Buds. It puts a headphones button in the top panel, shows connection status and available battery information, and displays a dark popup when your earbuds connect or disconnect.
 
-The popup can show a custom name, model, color, image, and size. Choose one of six popup positions, or switch to **Panel indicator only** to keep the status in the top bar without showing a popup. The panel indicator can be placed on the left, center, or right, with a selectable icon and custom text. Extension settings use a dark appearance.
+## Download version 0.0.5
+
+- [Install the GNOME extension](GalaxyBudsNotifier-0.0.5.shell-extension.zip)
+
+The popup can show a custom name, model, color, image, and size. It includes built-in images for the Galaxy Buds models and selects one from the chosen model (or the detected Bluetooth device name); an image you upload overrides the built-in one. Choose one of six popup positions, or switch to **Panel indicator only** to keep the status in the top bar without showing a popup. The panel indicator can be placed on the left, center, or right, with a selectable icon and custom text. Extension settings use a dark appearance.
 
 The popup uses Blur my Shell's `bms-popup-blur-target` integration class. To see the blur, turn on **Blur with Blur My Shell** in these preferences and also enable **Popup blur** in Blur My Shell's own preferences. The extension does not require Blur my Shell to be installed. [Blur my Shell integration guide](https://github.com/aunetx/blur-my-shell/blob/master/docs/extension-integration.md)
 
-The panel menu also includes **Noise control** choices for noise cancelling, transparency, and normal mode. This feature uses the [BudsLink](https://maniacx.github.io/BudsLink/) app as its Bluetooth control backend. Install BudsLink from Flathub or your software manager. When this extension starts at login, it activates BudsLink's background D-Bus service and keeps it running; disabling the extension releases the service. Supported modes depend on earbud model and firmware; see BudsLink's [Samsung compatibility list](https://maniacx.github.io/BudsLink/galaxy). Connection and battery information continue to work without BudsLink.
-
-<img width="1248" height="964" alt="image" src="https://github.com/user-attachments/assets/d475f1dc-baa5-46a7-af28-17fddbf973df" />
-
+The panel menu also includes **Noise control** choices for noise cancelling, transparency, and normal mode. This feature uses the [BudsLink](https://maniacx.github.io/BudsLink/) app as its Bluetooth control backend. Install BudsLink from Flathub or your software manager. When this extension starts at login, it activates BudsLink's background D-Bus service and keeps it running; if D-Bus activation fails, it tries to start the Flatpak service directly. BudsLink's background service runs without opening its regular app window or showing a separate tray icon. Disabling the extension releases the service. Supported modes depend on earbud model and firmware; see BudsLink's [Samsung compatibility list](https://maniacx.github.io/BudsLink/galaxy). Connection and battery information continue to work without BudsLink.
 
 ## Important: check your desktop
 
-This extension works with **GNOME Shell 45 or above**. It does not work on Linux Mint's standard Cinnamon desktop. Extension Manager can manage GNOME Shell extensions, but it cannot add them to Cinnamon. On Mint, this requires logging in to a GNOME Shell session.
+This extension works with **GNOME Shell 45, 46, 47, or 48**. It does not work on Linux Mint's standard Cinnamon desktop. Extension Manager can manage GNOME Shell extensions, but it cannot add them to Cinnamon. On Mint, this requires logging in to a GNOME Shell session.
 
 To see which desktop you are using, open **Settings → About** and look for **Desktop Environment** or **Window Manager**. If it says Cinnamon, this extension will not load in your current session.
 
@@ -23,7 +24,7 @@ To see which desktop you are using, open **Settings → About** and look for **D
 2. Right-click an empty area inside that folder and choose **Open in Terminal**. Create the install file by running:
 
    ```
-   gnome-extensions pack extension --force --out-dir .
+   ./pack-extension.sh
    ```
 
 3. Install the bundle by running this command in the same terminal:
