@@ -1,7 +1,8 @@
 # Galaxy Buds Notifier
 
 Galaxy Buds Notifier is a **GNOME Shell extension** for Samsung Galaxy Buds. It puts a headphones button in the top panel, shows connection status and available battery information, and displays a dark popup when your earbuds connect or disconnect.
-<img width="1248" height="964" alt="Captura de tela de 2026-12-05 22-03-52" src="https://github.com/user-attachments/assets/ecd4b47d-53aa-4b8f-ba4f-9eda98b4347d" />
+<img width="1146" height="963" alt="image" src="https://github.com/user-attachments/assets/2fd517b0-d1b6-4948-bcc0-ad04f9facab7" />
+
 
 ## Downloads
 
