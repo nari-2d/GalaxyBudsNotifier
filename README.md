@@ -55,7 +55,7 @@ The extension checks Bluetooth every five seconds. It only recognizes devices wh
 
 ## Troubleshooting
 
-**The headphones icon does not appear.** Confirm that you are using GNOME Shell 45–48, then check that the extension is turned on in Extension Manager. On Wayland, log out and log back in after installing if the extension does not appear immediately.
+**The headphones icon does not appear.** Confirm that you are using GNOME Shell 45 or above, then check that the extension is turned on in Extension Manager. On Wayland, log out and log back in after installing if the extension does not appear immediately.
 
 **The earbuds are not listed.** Pair and connect them in Bluetooth settings. Check that the device name includes “Galaxy Buds”.
 
